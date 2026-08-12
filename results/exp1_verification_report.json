@@ -1,0 +1,37 @@
+{
+  "experiment": "Exp 1 \u2014 Formula-Level Reproduction of Inventory-Based Market-Making Theory",
+  "test_parameters": {
+    "s": 100.0,
+    "q": 0.0,
+    "t": 0.0,
+    "gamma": 0.1,
+    "sigma": 2.0,
+    "T": 1.0,
+    "k": 1.5,
+    "omega": 0.5
+  },
+  "identity_checks": {
+    "r_avg_identity": true,
+    "quote_midpoint_identity": true,
+    "spread_identity": true,
+    "reservation_convergence_at_T": true
+  },
+  "numeric_evaluation": {
+    "r_ask": 100.2,
+    "r_bid": 99.8,
+    "r_avg": 100.0,
+    "delta_ask": 0.8453852113757117,
+    "delta_bid": 0.8453852113757117,
+    "spread": 1.6907704227514233
+  },
+  "approximation_residuals": {
+    "spread_first_order_residual": 0.04256291058190986,
+    "r_avg_at_T_residual": 0.0,
+    "finite_infinite_r_ask_residual": 0.1922071315328111,
+    "description": {
+      "spread_first_order_residual": "|(2/\u03b3)\u00b7ln(1+\u03b3/k) - 2/k| \u2014 error from linearising the ln spread term",
+      "r_avg_at_T_residual": "|r_avg(t=T) - s| \u2014 should be exactly 0 (convergence at maturity)",
+      "finite_infinite_r_ask_residual": "|r_ask_finite - r_ask_inf| \u2014 finite vs. infinite horizon comparison"
+    }
+  }
+}

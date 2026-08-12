@@ -1,0 +1,7 @@
+gamma,strategy,frac_lambda_dt_gt1,frac_paths_simult_fill,frac_neg_delta_ask,frac_neg_delta_bid
+0.01,inventory_aware,0.0,13.025,0.0,0.0
+0.01,symmetric_dynamic,0.0,13.041,0.0,0.0
+0.1,inventory_aware,0.000155,10.626,0.000715,0.00065
+0.1,symmetric_dynamic,0.0,10.69,0.0,0.0
+0.5,inventory_aware,0.02546,5.467,0.036645,0.03519
+0.5,symmetric_dynamic,0.0,5.475,0.0,0.0
